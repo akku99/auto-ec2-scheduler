@@ -1,5 +1,6 @@
 # 🔄 Auto Start/Stop EC2 Instances using AWS Lambda and CloudWatch
 
+# 🚀 Project Overview
 This project automates the **start** and **stop** of EC2 instances using **AWS Lambda functions**, scheduled via **CloudWatch Events (EventBridge)**.
 
 ---
@@ -63,4 +64,3 @@ This project automates the **start** and **stop** of EC2 instances using **AWS L
 
 ---
 
-## 📂 Folder Structure
